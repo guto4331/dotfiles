@@ -6,4 +6,9 @@ return {
 		dependencies = { "nvim-tree/nvim-web-devicons" },
 		opts = {},
 	},
+	{
+		"nwiizo/marp.nvim",
+		main = "marp",
+		opts = {},
+	},
 }

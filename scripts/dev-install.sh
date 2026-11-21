@@ -94,6 +94,9 @@ nvm use default
 printf '\n==> Installing or updating Codex CLI\n'
 npm install --global @openai/codex
 
+printf '\n==> Marp CLIをインストールします\n'
+npm install --global @marp-team/marp-cli@4
+
 printf '\n==> Installing or updating Herdr\n'
 curl -fsSL https://herdr.dev/install.sh | sh
 
@@ -111,6 +114,7 @@ printf '\n==> Installed versions\n'
 node --version
 npm --version
 codex --version
+marp --version
 herdr --version
 lazygit --version
 rustc --version
